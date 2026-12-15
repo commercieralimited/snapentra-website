@@ -1,0 +1,1 @@
+# Add the exact authorized seller line from your AdMob account before monetized release.
